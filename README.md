@@ -1,1 +1,18 @@
-# About-Me
+# 💫 About Me:
+# 👋 Hi, I'm Ve<br><br>I'm a **Data Science Trainer** with expertise in **Machine Learning**, **Power BI**, and **Data Analytics**. I currently train aspiring data professionals at **Itvedant**, where I design and deliver industry-oriented programs covering Python, SQL, Statistics, Machine Learning, Data Visualization, and Business Intelligence.<br><br>Beyond training, I actively work on **end-to-end Machine Learning projects**, including data preprocessing, exploratory data analysis (EDA), feature engineering, model development, evaluation, deployment, and dashboard creation. I enjoy building practical, real-world solutions that bridge the gap between data and business decision-making.<br><br>## 🚀 My Expertise<br><br>* 🤖 Machine Learning & Predictive Analytics<br>* 📊 Power BI Dashboard Development & Data Visualization<br>* 🐍 Python for Data Science<br>* 🗄️ SQL & Database Management<br>* 📈 Statistics & Exploratory Data Analysis (EDA)<br>* ⚙️ Data Preprocessing & Feature Engineering<br>* 🌐 Model Deployment (FastAPI, Streamlit)<br><br>## 💼 What You'll Find Here<br><br>* Machine Learning projects<br>* Power BI dashboards<br>* Data Analytics case studies<br>* Python notebooks and tutorials<br>* End-to-end data science workflows<br>* Learning resources for aspiring data professionals<br><br>I'm passionate about helping learners and professionals build practical data science skills while continuously exploring new technologies in AI, Machine Learning, and Business Intelligence.<br><br>📫 **Let's connect and build impactful data-driven solutions together!**<br>
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veena-s-k-1325a1338/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kuttyveena01@gmail.com) 
+
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=VeenaKutty-01&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=VeenaKutty-01&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=VeenaKutty-01&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=VeenaKutty-01&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
